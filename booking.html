@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Summit Ridge Advisory | Reserve Your Private Strategy Session</title>
+    <meta
+      name="description"
+      content="Reserve your private strategy session after submitting your advisory intake application."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="premium-icons.css" />
+  </head>
+  <body>
+    <!-- Site Header -->
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Primary">
+          <a class="nav__logo" href="index.html">Summit Ridge Advisory</a>
+          <button
+            class="nav__toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span class="nav__toggle-bar" aria-hidden="true"></span>
+            <span class="nav__toggle-bar" aria-hidden="true"></span>
+            <span class="nav__toggle-bar" aria-hidden="true"></span>
+          </button>
+          <div class="nav__actions">
+            <a class="btn btn--ghost" href="index.html" data-transition>
+              Back to Advisory Overview
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <!-- Booking Hero -->
+      <section class="section section--deep">
+        <div class="container booking-hero">
+          <p class="eyebrow">Qualified Applicant Booking</p>
+          <h1 class="hero__title">Reserve Your Private Strategy Session.</h1>
+          <p class="hero__subtitle">
+            This calendar is designed for qualified $10k+/month service
+            businesses ready to implement advisory-level pipeline upgrades.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#calendar">Reserve My Session</a>
+            <a class="btn btn--ghost" href="index.html#application-form" data-transition>
+              Update My Application
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fit Checklist -->
+      <section class="section section--light" id="fit-checklist">
+        <div class="container split-panel">
+          <div>
+            <p class="eyebrow">Best Fit Criteria</p>
+            <h2 class="section__title">This session is best for operators who:</h2>
+            <ul class="list list--tight">
+              <li>Generate at least $10k/month in coaching or consulting revenue.</li>
+              <li>Sell premium offers and want higher-quality sales conversations.</li>
+              <li>Are prepared to implement strategy within the next 90 days.</li>
+            </ul>
+          </div>
+          <div class="stacked-media">
+            <figure class="image-frame image-frame--hero reveal">
+              <img
+                src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                alt="Premium consulting team preparing for a private strategy session."
+                width="1400"
+                height="875"
+                loading="lazy"
+              />
+            </figure>
+            <div class="card card--surface reveal">
+              <p class="card__kicker">Session Scope</p>
+              <p class="card__text">
+                In 30 minutes, we diagnose your pipeline constraints, identify
+                major leverage points, and outline the highest-impact execution
+                sequence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Calendar + Risk Reversal -->
+      <section class="section section--dark" id="calendar">
+        <div class="container booking-layout">
+          <div class="booking-frame reveal">
+            <div class="booking__placeholder">
+              <p class="booking__label">Private Session Calendar</p>
+              <p class="booking__text">
+                Applications that are misaligned may be declined.
+              </p>
+            </div>
+            <iframe
+              class="booking__embed"
+              src="https://calendly.com/edjaysingson17/30min"
+              title="Calendly scheduling page"
+              loading="lazy"
+            ></iframe>
+          </div>
+
+          <aside class="booking__details reveal">
+            <div class="card card--dark">
+              <p class="card__kicker">Call Agenda</p>
+              <h2 class="card__title">What We Cover</h2>
+              <ul class="list list--tight">
+                <li>Positioning clarity and market signal strength.</li>
+                <li>Qualification architecture before calendar booking.</li>
+                <li>Conversion blockers in your strategy call process.</li>
+                <li>Prioritized 90-day implementation path.</li>
+              </ul>
+            </div>
+
+            <div class="card card--surface risk-card">
+              <p class="card__kicker">Risk Reversal</p>
+              <p class="card__text">
+                If we cannot identify at least 3 pipeline leaks on the call, we
+                will tell you directly and point you to the best next resource.
+              </p>
+            </div>
+
+            <button class="btn btn--primary booking__confirm" type="button">
+              I Have Reserved My Session
+            </button>
+
+            <div class="booking__confirmation" aria-live="polite">
+              <p class="booking__confirmation-title">
+                Session confirmed. Complete your prep checklist.
+              </p>
+              <p class="booking__confirmation-text">
+                Move to the prep page so we can use your call time for decisions,
+                not discovery.
+              </p>
+              <a class="btn btn--ghost" href="thank-you.html" data-transition>
+                Go to Session Prep
+              </a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <div class="container footer__content">
+        <p class="footer__logo">Summit Ridge Advisory</p>
+        <div class="footer__links">
+          <a href="privacy.html" data-transition>Privacy</a>
+          <a href="terms.html" data-transition>Terms</a>
+          <a href="mailto:hello@summitridgeadvisory.com">Contact</a>
+        </div>
+      </div>
+      <p class="footer__meta">(c) 2026 Summit Ridge Advisory. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

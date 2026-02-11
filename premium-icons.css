@@ -1,0 +1,18 @@
+﻿.card__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(95, 127, 166, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent-strong);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 20px rgba(17, 26, 42, 0.12);
+  margin-bottom: var(--space-2);
+}
+
+.card__icon svg {
+  width: 20px;
+  height: 20px;
+}

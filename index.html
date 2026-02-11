@@ -1,0 +1,649 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Summit Ridge Advisory | Private Pipeline Advisory</title>
+    <meta
+      name="description"
+      content="Selective advisory funnel for $10k+/month coaches and consultants seeking qualified strategy call volume."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="premium-icons.css" />
+  </head>
+  <body>
+    <!-- Site Header -->
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Primary">
+          <a class="nav__logo" href="index.html">Summit Ridge Advisory</a>
+          <button
+            class="nav__toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span class="nav__toggle-bar" aria-hidden="true"></span>
+            <span class="nav__toggle-bar" aria-hidden="true"></span>
+            <span class="nav__toggle-bar" aria-hidden="true"></span>
+          </button>
+          <div class="nav__actions">
+            <a class="btn btn--ghost" href="booking.html" data-transition>
+              Private Session Access
+            </a>
+            <a class="btn btn--primary" href="#application-form">
+              Apply for a 90-Day Pipeline Audit
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <!-- Hero + Application -->
+      <section class="hero section--deep" id="top">
+        <div class="container hero__shell">
+          <div class="hero__content">
+            <p class="eyebrow">For $10k+/Month Coaches and Consultants</p>
+            <h1 class="hero__title">
+              Add 8-15 Qualified Strategy Calls in 90 Days Without Discounting
+              Your Expertise.
+            </h1>
+            <p class="hero__subtitle">
+              We help premium experts install an advisory-grade client
+              acquisition operating system that increases qualified demand,
+              protects your calendar, and improves close conditions.
+            </p>
+            <p class="positioning-statement">
+              We help $10k+/month coaches and consultants build a predictable
+              pipeline of qualified strategy calls and convert them into premium
+              engagements by installing an advisory-grade client acquisition
+              operating system that combines positioning precision,
+              qualification architecture, and conversion governance.
+            </p>
+            <div class="proof-inline" aria-label="Authority signals">
+              <span class="proof-chip">Principal Client Acquisition Advisor</span>
+              <span class="proof-chip"
+                >Authority-to-Appointment Operating System™</span
+              >
+              <span class="proof-chip">Selective Intake: 12 Spots Monthly</span>
+            </div>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#application-form">
+                Apply for a 90-Day Pipeline Audit
+              </a>
+              <a class="btn btn--ghost" href="#fit-criteria">
+                See If You Qualify
+              </a>
+            </div>
+            <p class="scarcity-note">
+              We open up to 12 strategy review spots per month for qualified
+              applicants.
+            </p>
+            <figure class="image-frame image-frame--hero hero-media reveal">
+              <img
+                src="https://images.pexels.com/photos/6594782/pexels-photo-6594782.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                alt="Senior consultants reviewing client pipeline strategy in a premium office."
+                width="1400"
+                height="875"
+                loading="eager"
+              />
+            </figure>
+          </div>
+
+          <aside class="card application-card reveal" aria-label="Application form">
+            <p class="card__kicker">Selective Advisory Intake</p>
+            <h2 class="card__title">Apply for Your 90-Day Pipeline Audit</h2>
+            <p class="card__subtitle">
+              Every application is reviewed for fit before strategy planning.
+              This protects call quality for serious operators.
+            </p>
+            <form
+              id="application-form"
+              class="form"
+              data-form="lead"
+              data-success-message="Application received. Redirecting you to private session booking."
+              data-success-redirect="booking.html"
+              action="https://formspree.io/f/xkovowaw"
+              method="POST"
+              novalidate
+            >
+              <input
+                type="hidden"
+                name="formName"
+                value="Pipeline Audit Application"
+              />
+
+              <div class="form__field">
+                <label class="form__label" for="lead-name">Full Name</label>
+                <input
+                  class="form__input"
+                  type="text"
+                  id="lead-name"
+                  name="name"
+                  autocomplete="name"
+                  aria-describedby="lead-name-error"
+                  placeholder="Jordan Blake"
+                  required
+                />
+                <span
+                  class="form__error"
+                  id="lead-name-error"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="lead-email">Work Email</label>
+                <input
+                  class="form__input"
+                  type="email"
+                  id="lead-email"
+                  name="email"
+                  autocomplete="email"
+                  aria-describedby="lead-email-error"
+                  placeholder="jordan@company.com"
+                  required
+                />
+                <span
+                  class="form__error"
+                  id="lead-email-error"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="lead-revenue"
+                  >Current Monthly Revenue</label
+                >
+                <select
+                  class="form__select"
+                  id="lead-revenue"
+                  name="revenueRange"
+                  aria-describedby="lead-revenue-error"
+                  required
+                >
+                  <option value="">Select one</option>
+                  <option>$10k - $30k</option>
+                  <option>$30k - $75k</option>
+                  <option>$75k - $150k</option>
+                  <option>$150k+</option>
+                </select>
+                <span
+                  class="form__error"
+                  id="lead-revenue-error"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="offer-model"
+                  >Primary Offer Model</label
+                >
+                <select
+                  class="form__select"
+                  id="offer-model"
+                  name="offerModel"
+                  aria-describedby="offer-model-error"
+                  required
+                >
+                  <option value="">Select one</option>
+                  <option>1:1 Coaching or Consulting</option>
+                  <option>Group Advisory Program</option>
+                  <option>Done-With-You Implementation</option>
+                  <option>Boutique Agency Service</option>
+                </select>
+                <span
+                  class="form__error"
+                  id="offer-model-error"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="bottleneck"
+                  >Main Pipeline Bottleneck</label
+                >
+                <select
+                  class="form__select"
+                  id="bottleneck"
+                  name="bottleneck"
+                  aria-describedby="bottleneck-error"
+                  required
+                >
+                  <option value="">Select one</option>
+                  <option>Low Qualified Lead Volume</option>
+                  <option>Weak Positioning Against Competitors</option>
+                  <option>Poor Show-Up Rate on Calls</option>
+                  <option>Low Conversion From Calls to Clients</option>
+                </select>
+                <span
+                  class="form__error"
+                  id="bottleneck-error"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="timeline"
+                  >Implementation Timeline</label
+                >
+                <select
+                  class="form__select"
+                  id="timeline"
+                  name="timeline"
+                  aria-describedby="timeline-error"
+                  required
+                >
+                  <option value="">Select one</option>
+                  <option>Within 30 Days</option>
+                  <option>Within 60 Days</option>
+                  <option>Within 90 Days</option>
+                  <option>Exploring Options</option>
+                </select>
+                <span
+                  class="form__error"
+                  id="timeline-error"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit">
+                Submit My Application
+              </button>
+              <p class="form__fineprint">
+                Manual review process: only aligned operators move to private
+                session scheduling.
+              </p>
+              <p class="form__fineprint">
+                Best fit: $10k+/month coaches and consultants with premium
+                offers.
+              </p>
+              <p class="form__fineprint form__fineprint--muted">
+                Confidential intake. No spam. Unsubscribe anytime.
+              </p>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Pain Amplification -->
+      <section class="section section--light" id="fit-criteria">
+        <div class="container split-panel">
+          <div>
+            <p class="eyebrow">Why Most Calendars Stay Full but Revenue Stalls</p>
+            <h2 class="section__title">
+              Unqualified demand drains attention, compresses pricing, and hides
+              your real growth ceiling.
+            </h2>
+            <p class="section__subtitle">
+              The issue is usually not effort. It is a system that attracts
+              interest without enforcing intent.
+            </p>
+          </div>
+          <div class="card card--surface reveal">
+            <ul class="list list--tight">
+              <li>
+                You spend hours on calls that never had the authority or budget
+                to buy.
+              </li>
+              <li>
+                Messaging attracts curious prospects, not committed buyers.
+              </li>
+              <li>
+                Follow-up is inconsistent, so high-intent leads cool off.
+              </li>
+              <li>
+                Calendar activity looks busy while actual pipeline quality drops.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Unique Mechanism -->
+      <section class="section section--dark" id="framework">
+        <div class="container">
+          <div class="section__header section__header--center">
+            <p class="eyebrow">Proprietary Method</p>
+            <h2 class="section__title">
+              The Authority-to-Appointment Operating System™
+            </h2>
+            <p class="section__subtitle">
+              A structured advisory framework engineered to increase qualified
+              call volume and improve close conditions.
+            </p>
+          </div>
+          <div class="grid grid--cards">
+            <article class="card card--dark reveal">
+              <p class="card__kicker">Phase 01</p>
+              <h3 class="card__title">Signal Calibration</h3>
+              <p class="card__text">
+                Define market, buyer language, and authority angle that attracts
+                decision-makers instead of browsers.
+              </p>
+            </article>
+            <article class="card card--dark reveal">
+              <p class="card__kicker">Phase 02</p>
+              <h3 class="card__title">Offer Elevation</h3>
+              <p class="card__text">
+                Reposition your offer around business outcomes to increase
+                perceived value and urgency.
+              </p>
+            </article>
+            <article class="card card--dark reveal">
+              <p class="card__kicker">Phase 03</p>
+              <h3 class="card__title">Qualification Architecture</h3>
+              <p class="card__text">
+                Install fit filters and intent checkpoints before prospects ever
+                reach your calendar.
+              </p>
+            </article>
+            <article class="card card--dark reveal">
+              <p class="card__kicker">Phase 04</p>
+              <h3 class="card__title">Advisory Conversion Protocol</h3>
+              <p class="card__text">
+                Structure strategy calls around diagnosis, gap exposure, and
+                aligned next-step decisions.
+              </p>
+            </article>
+            <article class="card card--dark reveal">
+              <p class="card__kicker">Phase 05</p>
+              <h3 class="card__title">Pipeline Optimization Loop</h3>
+              <p class="card__text">
+                Track call quality, show-up rates, and close friction to improve
+                conversion every week.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proof Section -->
+      <section class="section section--light" id="proof">
+        <div class="container">
+          <div class="section__header">
+            <p class="eyebrow">Proof Snapshot</p>
+            <h2 class="section__title">
+              Recent client outcomes across coaching and consulting engagements.
+            </h2>
+            <p class="section__subtitle">
+              Positioning stays conservative while preserving premium authority
+              framing.
+            </p>
+            <p class="form__fineprint form__fineprint--muted">
+              Illustrative client examples based on common advisory outcomes.
+            </p>
+          </div>
+          <div class="grid grid--metrics">
+            <article class="metric-card reveal">
+              <p class="metric-card__value">+37%</p>
+              <p class="metric-card__label">Increase in Qualified Call Volume</p>
+            </article>
+            <article class="metric-card reveal">
+              <p class="metric-card__value">54 Days</p>
+              <p class="metric-card__label">Time to Stabilize Pipeline Quality</p>
+            </article>
+            <article class="metric-card reveal">
+              <p class="metric-card__value">83%</p>
+              <p class="metric-card__label">Strategy Call Show-Up Rate</p>
+            </article>
+          </div>
+          <div class="grid grid--testimonials">
+            <article class="testimonial reveal">
+              <p class="testimonial__quote">
+                "We stopped filling the calendar with low-intent calls. In 8
+                weeks, qualified strategy calls increased by 42% and sales
+                conversations became much cleaner."
+              </p>
+              <p class="testimonial__meta">
+                Maya Torres, Executive Coach, +42% qualified calls in 60 days
+              </p>
+            </article>
+            <article class="testimonial reveal">
+              <p class="testimonial__quote">
+                "The qualification updates alone changed everything. Our
+                show-up rate moved from 61% to 86% and close conversations felt
+                far more prepared."
+              </p>
+              <p class="testimonial__meta">
+                Daniel Kim, B2B Sales Consultant, 61% to 86% show-up rate in 45
+                days
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Premium Visual Strip -->
+      <section class="section section--light section--strip" aria-label="Advisory work snapshots">
+        <div class="container">
+          <div class="image-strip">
+            <figure class="image-frame image-frame--tile reveal">
+              <img
+                src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Executive team collaborating during a strategic planning workshop."
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="image-frame image-frame--tile reveal">
+              <img
+                src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Consulting advisor guiding a premium client meeting."
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="image-frame image-frame--tile reveal">
+              <img
+                src="https://images.pexels.com/photos/3184637/pexels-photo-3184637.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Leadership team reviewing metrics and funnel performance."
+                width="900"
+                height="675"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Offer Stack -->
+      <section class="section section--deep" id="offer-stack">
+        <div class="container">
+          <div class="section__header section__header--center">
+            <p class="eyebrow">What You Get</p>
+            <h2 class="section__title">
+              A strategic mini-system, not a generic free training.
+            </h2>
+            <p class="section__subtitle">
+              Each component is designed to increase lead quality and conversion
+              confidence.
+            </p>
+          </div>
+          <div class="grid grid--cards">
+            <article class="card card--surface reveal">
+              <h3 class="card__title">Pipeline Diagnostic Scorecard</h3>
+              <p class="card__text">
+                Identifies where demand quality breaks across traffic, message,
+                and conversion sequence.
+              </p>
+              <p class="value-anchor">Value Anchor: $1,500</p>
+            </article>
+            <article class="card card--surface reveal">
+              <h3 class="card__title">Messaging Reframe Blueprint</h3>
+              <p class="card__text">
+                Repositions your offer around outcomes that attract premium
+                buyers instead of price shoppers.
+              </p>
+              <p class="value-anchor">Value Anchor: $2,000</p>
+            </article>
+            <article class="card card--surface reveal">
+              <h3 class="card__title">Qualification Architecture Map</h3>
+              <p class="card__text">
+                Establishes fit criteria, filters, and pre-call checkpoints to
+                protect calendar quality.
+              </p>
+              <p class="value-anchor">Value Anchor: $2,500</p>
+            </article>
+            <article class="card card--surface reveal">
+              <h3 class="card__title">Advisory Call Conversion Structure</h3>
+              <p class="card__text">
+                Uses a strategic diagnosis flow that makes buying decisions
+                logical and low-friction.
+              </p>
+              <p class="value-anchor">Value Anchor: $3,000</p>
+            </article>
+            <article class="card card--surface reveal">
+              <h3 class="card__title">90-Day Execution Roadmap</h3>
+              <p class="card__text">
+                Prioritized rollout plan tied to measurable pipeline and booking
+                performance targets.
+              </p>
+              <p class="value-anchor">Value Anchor: $3,500</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section--light" id="faq">
+        <div class="container">
+          <div class="section__header">
+            <p class="eyebrow">Objection Handling</p>
+            <h2 class="section__title">Questions before you apply.</h2>
+          </div>
+          <div class="faq">
+            <details class="faq__item">
+              <summary>Who is this a fit for?</summary>
+              <p>
+                Coaches and consultants doing at least $10k/month with a premium
+                offer and clear intent to implement.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>How quickly can results show up?</summary>
+              <p>
+                Most operators see early signal improvements in 30-45 days once
+                positioning and qualification controls are installed.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>Do I need paid ads to make this work?</summary>
+              <p>
+                No. This system focuses on message-market fit and conversion
+                governance first. Ads can be layered later if needed.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>Is the strategy session a sales pitch?</summary>
+              <p>
+                The session is diagnostic-first. If there is a fit, next steps
+                are presented clearly. If not, we tell you directly.
+              </p>
+            </details>
+            <details class="faq__item">
+              <summary>Will this be too complex for my team?</summary>
+              <p>
+                The rollout is staged by priority. You execute in sequence,
+                avoiding unnecessary tools or bloated funnels.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Founder Positioning -->
+      <section class="section section--dark" id="founder">
+        <div class="container split-panel">
+          <div>
+            <p class="eyebrow">From the Strategy Office at Summit Ridge Advisory</p>
+            <h2 class="section__title">
+              Advisory-level client acquisition for premium expert businesses.
+            </h2>
+            <p class="section__subtitle">
+              Summit Ridge Advisory operates as a strategic growth partner for
+              founders who need more than tactics. We design revenue systems
+              that improve who books, who shows, and who buys.
+            </p>
+            <p class="section__subtitle">
+              Lead strategist title: <strong>Principal Client Acquisition Advisor</strong>.
+            </p>
+          </div>
+          <div class="card card--dark reveal">
+            <p class="card__kicker">Authority Signals</p>
+            <ul class="list list--tight">
+              <li>Framework-led advisory model, not one-off funnel templates.</li>
+              <li>Selective client intake to maintain implementation depth.</li>
+              <li>Operating-system approach across positioning and conversion.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Wide Visual Banner -->
+      <section class="section section--light section--strip" aria-label="Strategic advisory environment">
+        <div class="container">
+          <figure class="image-frame image-banner reveal">
+            <img
+              src="https://images.pexels.com/photos/7437499/pexels-photo-7437499.jpeg?auto=compress&cs=tinysrgb&w=1800"
+              alt="Advisor presenting strategic recommendations to business leaders."
+              width="1800"
+              height="1012"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="section section--light" id="apply-now">
+        <div class="container cta-panel">
+          <div>
+            <p class="eyebrow">Final Step</p>
+            <h2 class="section__title">
+              Apply now if you want a higher-quality pipeline in the next 90
+              days.
+            </h2>
+            <p class="section__subtitle">
+              We open up to 12 strategy review spots per month for qualified
+              applicants.
+            </p>
+          </div>
+          <div class="cta-panel__actions">
+            <a class="btn btn--primary" href="#application-form">
+              Apply for a 90-Day Pipeline Audit
+            </a>
+            <a class="btn btn--ghost" href="booking.html" data-transition>
+              Already Approved? Reserve Your Session
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+      <div class="container footer__content">
+        <p class="footer__logo">Summit Ridge Advisory</p>
+        <div class="footer__links">
+          <a href="privacy.html" data-transition>Privacy</a>
+          <a href="terms.html" data-transition>Terms</a>
+          <a href="mailto:hello@summitridgeadvisory.com">Contact</a>
+        </div>
+      </div>
+      <p class="footer__meta">(c) 2026 Summit Ridge Advisory. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
